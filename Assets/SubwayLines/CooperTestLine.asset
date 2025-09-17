@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8e97676d22b4994b9ae18bd8aeeb21b, type: 3}
+  m_Name: CooperTestLine
+  m_EditorClassIdentifier: 
+  lineName: 
+  lineIndex: 11
+  posters: []
+  seatDwellers: []
+  microgamePrefabs:
+  - {fileID: 6329411051925094741, guid: cf91864416f3d1647b48e2cd386324dc, type: 3}
+  finalMicrogamePrefab: {fileID: 0}
+  gameAndPosterOrderMatters: 0
+  canPlayEndless: 1
+  microgamesUntilFinal: 10
+  initialGameSpeed: 1
+  SpeedUpEveryNMicrogames: 5
+  LevelUpEveryNMicrogames: 30
+  SpeedUpByHowMuch: 0.05

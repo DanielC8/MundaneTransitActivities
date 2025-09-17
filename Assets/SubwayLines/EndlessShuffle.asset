@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8e97676d22b4994b9ae18bd8aeeb21b, type: 3}
+  m_Name: EndlessShuffle
+  m_EditorClassIdentifier: 
+  lineName: Endless Shuffle
+  lineIndex: 100
+  posters:
+  - {fileID: -1925317056270435617, guid: dbb8fcd01ccbfff428ae2766390fa24f, type: 3}
+  - {fileID: 21300000, guid: 9c1a290edc604184ba8499b6f1d5536f, type: 3}
+  - {fileID: 21300000, guid: 9c1a290edc604184ba8499b6f1d5536f, type: 3}
+  - {fileID: 3640974474298409856, guid: 2de525d861666bc4e859bafd7d6e5463, type: 3}
+  - {fileID: 3640974474298409856, guid: 2de525d861666bc4e859bafd7d6e5463, type: 3}
+  - {fileID: 21300000, guid: e5d7520ee40f8b940ab7410015778ae2, type: 3}
+  - {fileID: 21300000, guid: e5d7520ee40f8b940ab7410015778ae2, type: 3}
+  - {fileID: 21300000, guid: cf1205f8a6b1d124d9b86b9786ddecfc, type: 3}
+  - {fileID: 21300000, guid: cf1205f8a6b1d124d9b86b9786ddecfc, type: 3}
+  - {fileID: 21300000, guid: d7d153f410a90ed4da7a5bc29390db3c, type: 3}
+  - {fileID: 21300000, guid: d7d153f410a90ed4da7a5bc29390db3c, type: 3}
+  - {fileID: 21300000, guid: 3aeef60a38072834b8978dd5cd799c89, type: 3}
+  - {fileID: 21300000, guid: 3aeef60a38072834b8978dd5cd799c89, type: 3}
+  - {fileID: 21300000, guid: 7340b4bcad00a164c844e8d208490aa0, type: 3}
+  - {fileID: 21300000, guid: 7340b4bcad00a164c844e8d208490aa0, type: 3}
+  - {fileID: 21300000, guid: 4a16b7df09c9623499588f7fc11b4c10, type: 3}
+  - {fileID: 21300000, guid: 4a16b7df09c9623499588f7fc11b4c10, type: 3}
+  - {fileID: 21300000, guid: da95c002c5e5cf249924bdf56a82285a, type: 3}
+  - {fileID: 21300000, guid: da95c002c5e5cf249924bdf56a82285a, type: 3}
+  - {fileID: -4815909931672391631, guid: 02efbcbb3df4dfb42a5abad4478e258d, type: 3}
+  - {fileID: -4815909931672391631, guid: 02efbcbb3df4dfb42a5abad4478e258d, type: 3}
+  - {fileID: 8131046552120181560, guid: 413ed089df94d634db037c9755871df0, type: 3}
+  - {fileID: 8131046552120181560, guid: 413ed089df94d634db037c9755871df0, type: 3}
+  microgamePrefabs:
+  - {fileID: 7438810140090642356, guid: cb3636477f20019499221f146541696d, type: 3}
+  - {fileID: 5840517993225633534, guid: 93d072eeb80983d48a961abe8259e56b, type: 3}
+  - {fileID: 3225854609194357004, guid: 47f37c72e6789584393bafbcce6b5e8b, type: 3}
+  - {fileID: 6134565221634809238, guid: 3298b2c29c5a63f4ab23f0f76c488ee0, type: 3}
+  - {fileID: 7103961189839742327, guid: ff527c121326f9b4191b1d358654b3b5, type: 3}
+  - {fileID: 2059964131858120311, guid: ac53cc698fc93024cbd0e1084e922c20, type: 3}
+  - {fileID: 7130822388143098898, guid: 0b31b334b1eeab74fa8a5bf9a4b72ca0, type: 3}
+  - {fileID: 2510655718263327838, guid: 74d2bc36e4b18fe44876bcf12c44278d, type: 3}
+  - {fileID: 6962422877251733061, guid: edf7c84d9a709154fa943fc0b15fb734, type: 3}
+  - {fileID: 790806685484922582, guid: d897bd83a2819714ab37d717fbe469ed, type: 3}
+  - {fileID: 1275934047221566156, guid: a9685dc040cf5fb4c82291e30f25f472, type: 3}
+  - {fileID: 8879641219693440281, guid: 46df988edef969c47816eae59fb65589, type: 3}
+  - {fileID: 6576237867033828072, guid: d75493a1ca6a9a3408e2579b58ad7b5f, type: 3}
+  - {fileID: 1190387329437675838, guid: 3de7cf40866c01148a989c6c91ecc690, type: 3}
+  - {fileID: 270559429180333870, guid: bc591accdfab9af459c6057677206f34, type: 3}
+  - {fileID: 2416304028896528228, guid: 2433c493f52009a4f861352fb62e6f3f, type: 3}
+  - {fileID: 3533928748115700086, guid: bf4321e868cfd344b96415047b4e67a7, type: 3}
+  finalMicrogamePrefab: {fileID: 0}
+  gameAndPosterOrderMatters: 0
+  canPlayEndless: 1
+  microgamesUntilFinal: 999
+  initialGameSpeed: 1
+  SpeedUpEveryNMicrogames: 5
+  LevelUpEveryNMicrogames: 30
+  SpeedUpByHowMuch: 0.1

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a1c58e8e01290f4d92b09a40c7c2de3, type: 3}
+  m_Name: FirstLinesOFDialogue
+  m_EditorClassIdentifier: 
+  dialogueTextChunks:
+  - Welcome to Mundane Transit Activities, or MTA for short.
+  - (No relation to the Metro Transit Authority.)
+  - MTA is played in short bursts of action called microgames. When the doors before
+    you open, be prepared for anything!
+  - Before the doors open, an icon will appear over the doors that shows how to use
+    your device to play the next microgame.
+  - The first microgame will start soon. Look for the input type icon, think fast,
+    and good luck!

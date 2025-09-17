@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a1c58e8e01290f4d92b09a40c7c2de3, type: 3}
+  m_Name: PostDuelDialogue
+  m_EditorClassIdentifier: 
+  dialogueTextChunks:
+  - Alright, we're coming up on the last microgame now.
+  - 'This last microgame has a new input type to learn too: motion.'
+  - Another passenger with Mundane fasion sense is asking you for a photo. Aim your
+    camera and snap the picture with the shutter button.

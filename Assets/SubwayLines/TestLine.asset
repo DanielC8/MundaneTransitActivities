@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8e97676d22b4994b9ae18bd8aeeb21b, type: 3}
+  m_Name: TestLine
+  m_EditorClassIdentifier: 
+  lineName: Red Line
+  lineIndex: 13
+  posters: []
+  seatDwellers: []
+  microgamePrefabs:
+  - {fileID: 2059964131858120311, guid: ac53cc698fc93024cbd0e1084e922c20, type: 3}
+  - {fileID: 6134565221634809238, guid: 3298b2c29c5a63f4ab23f0f76c488ee0, type: 3}
+  - {fileID: 5840517993225633534, guid: 93d072eeb80983d48a961abe8259e56b, type: 3}
+  - {fileID: 3225854609194357004, guid: 47f37c72e6789584393bafbcce6b5e8b, type: 3}
+  - {fileID: 6962422877251733061, guid: edf7c84d9a709154fa943fc0b15fb734, type: 3}
+  - {fileID: 7103961189839742327, guid: ff527c121326f9b4191b1d358654b3b5, type: 3}
+  - {fileID: 7438810140090642356, guid: cb3636477f20019499221f146541696d, type: 3}
+  - {fileID: 7130822388143098898, guid: 0b31b334b1eeab74fa8a5bf9a4b72ca0, type: 3}
+  - {fileID: 6962422877251733061, guid: edf7c84d9a709154fa943fc0b15fb734, type: 3}
+  finalMicrogamePrefab: {fileID: 2510655718263327838, guid: 74d2bc36e4b18fe44876bcf12c44278d, type: 3}
+  gameAndPosterOrderMatters: 0
+  canPlayEndless: 1
+  microgamesUntilFinal: 15
+  initialGameSpeed: 1
+  SpeedUpEveryNMicrogames: 5
+  LevelUpEveryNMicrogames: 30
+  SpeedUpByHowMuch: 0.05
