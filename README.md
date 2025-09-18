@@ -109,21 +109,50 @@ Assets/
 
 ## 🎨 Game Design Philosophy
 
-The game captures the mundane yet chaotic nature of public transportation through:
-- **Relatable Scenarios**: Each microgame represents real transit experiences
-- **Time Pressure**: Mimics the rushed nature of commuting
-- **Variety**: Like real transit, you never know what challenge comes next
-- **Progression**: Your journey gets more intense as you travel further
+The game captures the surreal experience of NYC subway life through a unique lens:
+
+### 🎭 Narrative Design
+- **Anonymous Protagonist**: The glitch-card-holder remains deliberately ambiguous - minimal appearance details allow every player to self-insert
+- **Perspective Shifts**: Sometimes you control yourself, sometimes you experience brief moments through other subway characters you're observing
+- **Grounded Fantasy**: All scenarios are based on real NYC subway experiences, but viewed through the "glitched" perspective
+
+### 🎮 Gameplay Principles
+- **Stay Present**: No microgames involve using phones as anything other than cameras - you remain aware of your surroundings
+- **Quick Decisions**: 5-10 second challenges mirror the split-second decisions of subway life
+- **Binary Outcomes**: Simple win/lose states keep focus on reaction and immersion
+- **Authentic Chaos**: Every scenario reflects genuine NYC transit experiences
+
+### 🚇 Technical Philosophy
+- **3D Without 3D**: Complex spatial concepts achieved through clever 2D scaling and perspective tricks
+- **Singleton Architecture**: Clean microgame management through `SingleMicrogameManager.MicrogameSingleton`
+- **Modular Design**: Each microgame is self-contained for easy expansion and testing
 
 ## 🤝 Contributing
 
 This appears to be a student project (NHSGA25-Team5). The codebase is well-organized with clear separation between different microgames, making it easy to add new challenges or modify existing ones.
 
 ### Adding New Microgames
-1. Create a new folder in `Assets/Scripts/`
-2. Implement `SingleMicrogameManager` for your game logic
-3. Create the visual prefab with appropriate components
-4. Add to a SubwayLine asset for integration
+
+#### Setup Requirements
+1. Create a new folder in `Assets/Scripts/[YourMicrogameName]/`
+2. Create an empty GameObject at position (0,0,0) and rotation (0,0,0) as the parent
+3. Add the `SingleMicrogameManager` component to this parent object
+4. **IMPORTANT**: Configure all settings in the SingleMicrogameManager inspector - there's a checkbox to ensure you don't forget!
+
+#### Programming Guidelines
+- **Use Singleton Reference**: Access the current microgame via `SingleMicrogameManager.MicrogameSingleton` instead of GetComponent calls
+- **No Camera/EventSystem**: Don't include cameras or event systems in your prefab - assume default 2D camera placement
+- **Two Key Functions**:
+  - `SingleMicrogameManager.MicrogameSingleton.triggerMicrogameEnd(bool didPlayerWin)` - Call when player wins/loses before timer expires
+  - `SingleMicrogameManager.MicrogameSingleton.isGameplayActive` - Read-only boolean, true when subway doors are open and gameplay is active
+
+#### Design Guidelines
+- Keep microgames to 5-10 seconds
+- Base scenarios on real NYC subway experiences
+- Maintain the "glitched MetroCard holder" perspective
+- Use simple win/lose outcomes
+- Avoid phone usage except as cameras
+- Keep player character details minimal for self-insertion
 
 ## 📄 License
 
