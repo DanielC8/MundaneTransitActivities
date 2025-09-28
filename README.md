@@ -1,6 +1,7 @@
 # Mundane Transit Activities
 
 A fast-paced mobile microgame collection set in the chaotic world of NYC Transit. After receiving a glitched MetroCard, witness all the subway shenanigans through rapid-fire mini-games!
+**works on touchscreen only**
 
 ## 🚇 Game Overview
 
