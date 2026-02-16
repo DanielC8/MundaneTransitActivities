@@ -1,164 +1,104 @@
 # Mundane Transit Activities
 
-A fast-paced mobile microgame collection set in the chaotic world of NYC Transit. After receiving a glitched MetroCard, witness all the subway shenanigans through rapid-fire mini-games!
-**works on touchscreen only**
+A fast-paced mobile microgame collection set in NYC's subway system. Built in Unity during CMU's National High School Game Academy (NHSGA), Summer 2025, for the Original Game Round (3 weeks). After receiving a glitched MetroCard from a broken machine, players experience the chaos of the subway through rapid-fire mini-games lasting 5-10 seconds each. Touchscreen only.
 
-## 🚇 Game Overview
+[Play the game on itch.io](https://danielc87.itch.io/mta)
 
-**Mundane Transit Activities** is a Unity-based mobile game where players experience the wild side of New York City's subway system. After getting a mysterious glitched MetroCard from a broken machine, you notice all the crazy things happening around you on the subway. Travel through NYC Transit lines, playing microgames at every station while witnessing the urban chaos unfold.
+## Features
 
-### 🎭 The Story
-You are the holder of a glitched MetroCard, experiencing the subway through a unique lens. Each microgame represents the shenanigans and everyday chaos of NYC transit - from the perspective of someone who's suddenly aware of all the wild things happening around them. You might control yourself, or briefly experience the world through the eyes of other subway characters you're observing.
+- **22 Unique Microgames**: Card swiping, bug stomping, crowd dodging, guitar strumming, slot machines, rhythm battles, and more, all based on real NYC subway scenarios.
+- **Multiple Input Types**: Single finger tap/drag, two-finger gestures, and motion/gyroscope controls.
+- **Progressive Difficulty**: Game speed increases ~5% every 5 microgames, capping at 2.8x. Players start with 4 lives.
+- **Subway Line Structure**: Each line contains 20 microgames ending with a boss encounter. Includes tutorial, story, and endless modes.
+- **FMOD Audio**: Contextual sound design with dynamic music, train door effects, and per-microgame audio events.
 
-### Key Features
+## How It Works
 
-- **🎮 Diverse Microgames**: Over a dozen unique mini-games including:
-  - **Card Swipe**: Navigate your transit card through the reader
-  - **Don't Touch the Dog**: Avoid petting the service animal
-  - **Bug Stomp**: Eliminate subway pests quickly
-  - **Crowd Dodge**: Navigate through busy commuters
-  - **Burger Grill**: Cook food at transit food stands
-  - **Rat Catcher**: Deal with subway wildlife
-  - And many more!
+1. **Start**: Player receives a glitched MetroCard and boards a subway line.
+2. **Train Doors Close**: Random posters and characters display between stations.
+3. **Doors Open**: A microgame loads with an input icon (one finger, two fingers, or gyro) and an action word (SWIPE, TAP, DODGE, etc.).
+4. **Play**: Complete the microgame within the time limit. Fail and lose a life.
+5. **Repeat**: After 20 microgames, face the line's boss. Lose all 4 lives and it's game over.
 
-- **📱 Mobile-First Design**: Optimized for touch controls with three input types:
-  - Single finger tap/drag
-  - Two-finger gestures
-  - Motion/gyroscope controls
+## Project Structure
 
-- **🚊 NYC Transit Line System**: Travel authentic NYC subway routes
-  - Each line contains 20 microgames (10 for tutorial)
-  - Themed collections with unique subway line personalities
-  - Boss microgames at the end of each line
-  - Random posters and characters between stations
-
-- **⚡ Progressive Difficulty**: 
-  - Start with 4 lives (hearts)
-  - Game speed increases ~5% every 5 microgames
-  - Longer, more challenging boss encounters
-  - Tutorial mode and endless play options
-
-- **🎵 Immersive Audio**: FMOD-powered sound design with:
-  - Realistic train door sounds
-  - Contextual audio for each microgame
-  - Dynamic music that responds to gameplay
-
-## 🎯 How to Play
-
-1. **Get Your Glitched MetroCard**: Begin your chaotic subway adventure
-2. **Board the Train**: Doors close, showing random passengers and posters
-3. **Watch for Cues**: Each microgame displays input icons and action words
-4. **React Fast**: 5-10 seconds to complete each subway scenario
-5. **Survive the Chaos**: Lose a life for each failed encounter
-6. **Reach the End**: Complete all 20 stations and face the line boss
-
-### Game Modes
-
-- **📚 Tutorial Mode**: Learn the ropes with guided instructions
-- **🎯 Story Mode**: Complete specific subway lines with boss challenges
-- **♾️ Endless Mode**: Play continuously with increasing difficulty
-
-## 🛠️ Technical Details
-
-### Built With
-- **Unity 2022.3+** - Game engine
-- **FMOD Studio** - Audio implementation
-- **Universal Render Pipeline (URP)** - Graphics rendering
-- **Unity Input System** - Modern input handling
-
-### Platform Support
-- **Primary**: Mobile (iOS/Android)
-- **Resolution**: Optimized for various mobile screen sizes
-- **Orientation**: Portrait mode
-
-### Project Structure
 ```
 Assets/
-├── Scripts/           # Game logic organized by microgame
-│   ├── CardSwipe/     # Transit card swiping game
-│   ├── NoTouchDog/    # Service animal avoidance
-│   ├── BugStomp/      # Pest elimination
-│   ├── CrowdDodge/    # Crowd navigation
-│   └── ...           # Additional microgames
-├── Scenes/           # Unity scenes for different game areas
-├── Prefabs/          # Reusable game objects
-├── Sprites/          # 2D artwork and UI elements
-├── Animations/       # Character and UI animations
-├── SubwayLines/      # Scriptable objects defining game routes
-└── Plugins/FMOD/     # Audio system integration
+├── Scripts/
+│   ├── GameManager.cs              # Singleton managing game flow, scoring, difficulty, and transitions
+│   ├── SingleMicrogameManager.cs   # Base controller for all microgames (timer, win/loss, input type)
+│   ├── CardSwipe/                  # Drag transit card through reader
+│   ├── NoTouchDog/                 # Avoid petting the service animal (survival-based)
+│   ├── BugStomp/                   # Tap moving insects
+│   ├── CrowdDodge/                 # Navigate through commuters (physics-based drag)
+│   ├── EpicSaxBattle/              # Rhythm game - tap falling notes
+│   ├── StrumMicrogame/             # Two-finger guitar strum
+│   ├── SlotGame/                   # Pull handle, match 3-of-a-kind
+│   ├── Duel/                       # Tap targets as they appear
+│   ├── ClimbSomething/             # Gyroscope/joystick platforming
+│   ├── StealWallet/                # Drag wallet to goal zone
+│   ├── VendingMachine/             # Swipe card + press button combo
+│   ├── Captcha/                    # Select correct answer from buttons
+│   ├── Boba/                       # Guide straw into bubble tea
+│   ├── Draw/                       # Draw/paint on screen
+│   ├── Trash/                      # Tap falling trash items
+│   ├── VampireSPot/                # Identify the vampire in a crowd
+│   └── ...                         # Additional microgames
+├── Scenes/
+│   ├── StartScene.unity            # Main menu
+│   ├── TestLevelScene.unity        # Primary gameplay scene
+│   └── TutorialScene.unity         # Guided tutorial
+├── ScriptableObjects/
+│   └── SubwayLine.cs               # Defines subway routes, microgame order, and difficulty settings
+├── Prefabs/                        # Reusable game objects (each microgame is a self-contained prefab)
+├── Sprites/                        # 2D artwork and UI
+├── Animations/                     # Character and UI animations
+├── SubwayLines/                    # ScriptableObject instances (StatenIslandLine, EndlessShuffle, etc.)
+└── Plugins/FMOD/                   # Audio system
 ```
 
-## 🚀 Getting Started
+## Core Scripts
 
-### Prerequisites
-- Unity 2022.3 or later
-- FMOD Studio (for audio editing)
-- Mobile development platform (iOS/Android SDK)
+### GameManager.cs
+Singleton orchestrating the game loop. Manages scoring, lives (4 by default), train door animations, difficulty scaling, poster/character displays between stations, and transitions between microgames. Handles tutorial mode with dialogue progression.
 
-### Setup Instructions
-1. Clone this repository
-2. Open the project in Unity
-3. Ensure FMOD plugin is properly configured
-4. Open `StartScene.unity` to begin
-5. Build for your target mobile platform
+### SingleMicrogameManager.cs
+Base controller attached to every microgame prefab. Manages the timer (default 7 seconds), tracks win/loss state, and defines the input type. Microgame scripts interact with it through two key members:
+- `SingleMicrogameManager.MicrogameSingleton.triggerMicrogameEnd(bool didPlayerWin)` - signals game completion.
+- `SingleMicrogameManager.MicrogameSingleton.isGameplayActive` - returns true when doors are open and gameplay is active.
 
-### Development Notes
-- The `GameManager` singleton handles overall game flow
-- Each microgame inherits from `SingleMicrogameManager`
-- Subway lines are defined as ScriptableObjects for easy content creation
-- Audio events are managed through FMOD integration
+### SubwayLine.cs (ScriptableObject)
+Defines each subway route: number of microgames before the boss, difficulty ramp rate, whether order is randomized or sequential, and references to microgame prefabs.
 
-## 🎨 Game Design Philosophy
+## Adding New Microgames
 
-The game captures the surreal experience of NYC subway life through a unique lens:
+1. Create a folder in `Assets/Scripts/YourMicrogameName/`.
+2. Create an empty GameObject at (0,0,0) as the parent and add the `SingleMicrogameManager` component.
+3. Configure settings in the inspector (timer, input type, default win state).
+4. In your scripts, use `SingleMicrogameManager.MicrogameSingleton` to check `isGameplayActive` and call `triggerMicrogameEnd()`.
+5. Do not include cameras or event systems in your prefab.
+6. Add the prefab to a SubwayLine ScriptableObject.
 
-### 🎭 Narrative Design
-- **Anonymous Protagonist**: The glitch-card-holder remains deliberately ambiguous - minimal appearance details allow every player to self-insert
-- **Perspective Shifts**: Sometimes you control yourself, sometimes you experience brief moments through other subway characters you're observing
-- **Grounded Fantasy**: All scenarios are based on real NYC subway experiences, but viewed through the "glitched" perspective
+## Requirements
 
-### 🎮 Gameplay Principles
-- **Stay Present**: No microgames involve using phones as anything other than cameras - you remain aware of your surroundings
-- **Quick Decisions**: 5-10 second challenges mirror the split-second decisions of subway life
-- **Binary Outcomes**: Simple win/lose states keep focus on reaction and immersion
-- **Authentic Chaos**: Every scenario reflects genuine NYC transit experiences
+- Unity 2022.3+
+- FMOD Studio (audio)
+- iOS or Android SDK for building
 
-### 🚇 Technical Philosophy
-- **3D Without 3D**: Complex spatial concepts achieved through clever 2D scaling and perspective tricks
-- **Singleton Architecture**: Clean microgame management through `SingleMicrogameManager.MicrogameSingleton`
-- **Modular Design**: Each microgame is self-contained for easy expansion and testing
+## Setup
 
-## 🤝 Contributing
+1. Clone the repository.
+2. Open in Unity 2022.3+.
+3. Ensure the FMOD plugin is configured.
+4. Open `StartScene.unity` and build for your target mobile platform.
 
-This appears to be a student project (NHSGA25-Team5). The codebase is well-organized with clear separation between different microgames, making it easy to add new challenges or modify existing ones.
+## Credits
 
-### Adding New Microgames
+Made during CMU's National High School Game Academy, Summer 2025 (Original Game Round).
 
-#### Setup Requirements
-1. Create a new folder in `Assets/Scripts/[YourMicrogameName]/`
-2. Create an empty GameObject at position (0,0,0) and rotation (0,0,0) as the parent
-3. Add the `SingleMicrogameManager` component to this parent object
-4. **IMPORTANT**: Configure all settings in the SingleMicrogameManager inspector - there's a checkbox to ensure you don't forget!
-
-#### Programming Guidelines
-- **Use Singleton Reference**: Access the current microgame via `SingleMicrogameManager.MicrogameSingleton` instead of GetComponent calls
-- **No Camera/EventSystem**: Don't include cameras or event systems in your prefab - assume default 2D camera placement
-- **Two Key Functions**:
-  - `SingleMicrogameManager.MicrogameSingleton.triggerMicrogameEnd(bool didPlayerWin)` - Call when player wins/loses before timer expires
-  - `SingleMicrogameManager.MicrogameSingleton.isGameplayActive` - Read-only boolean, true when subway doors are open and gameplay is active
-
-#### Design Guidelines
-- Keep microgames to 5-10 seconds
-- Base scenarios on real NYC subway experiences
-- Maintain the "glitched MetroCard holder" perspective
-- Use simple win/lose outcomes
-- Avoid phone usage except as cameras
-- Keep player character details minimal for self-insertion
-
-## 📄 License
-
-This project appears to be an educational/student project. Please check with the original team for licensing information.
-
----
-
-*All aboard the chaos express! 🚇*
+- **Daniel Cai** - Programmer / Producer
+- **Ezra Bierman** - Programmer
+- **Cooper Panaro** - Programmer
+- **Keira Zhang** - Artist
+- **Jay Pearse** - Artist
+- **Janani Satish** - Sound Designer
